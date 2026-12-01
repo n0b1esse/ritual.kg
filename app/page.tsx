@@ -9,7 +9,7 @@ import Advantages from '@/components/Advantages';
 import Testimonials from '@/components/Testimonials';
 import ContactCTA from '@/components/ContactCTA';
 import Footer from '@/components/Footer';
-import FloatingInstagram from '@/components/FloatingInstagram';
+import FloatingSocials from '@/components/FloatingSocials';
 import LeadModal from '@/components/LeadModal';
 import { MotionProvider } from '@/components/motion';
 import { Product } from '@/data/products';
@@ -50,7 +50,7 @@ export default function HomePage() {
         <ContactCTA onOrder={openGeneric} />
       </main>
       <Footer />
-      <FloatingInstagram />
+      <FloatingSocials />
       <LeadModal
         open={modalOpen}
         onClose={() => setModalOpen(false)}

@@ -6,7 +6,7 @@ import Gallery from './Gallery';
 import Testimonials from './Testimonials';
 import ContactCTA from './ContactCTA';
 import Footer from './Footer';
-import FloatingInstagram from './FloatingInstagram';
+import FloatingSocials from './FloatingSocials';
 import LeadModal from './LeadModal';
 import { MotionProvider } from './motion';
 import { Product } from '@/data/products';
@@ -40,7 +40,7 @@ export default function StandalonePage({ kind }: { kind: Kind }) {
         {kind === 'contacts' && <ContactCTA onOrder={openGeneric} />}
       </main>
       <Footer />
-      <FloatingInstagram />
+      <FloatingSocials />
       <LeadModal
         open={modalOpen}
         onClose={() => setModalOpen(false)}
