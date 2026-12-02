@@ -2,7 +2,14 @@
 import { Phone, MessageCircle, MapPin, Clock, Instagram } from 'lucide-react';
 import { Badge, H2 } from './Heading';
 import { Reveal } from './motion';
-import { WHATSAPP_NUMBER, PHONE_DISPLAY, PHONE_SECONDARY, INSTAGRAM_URL } from '@/lib/contact';
+import {
+  WHATSAPP_NUMBER,
+  PHONE_DISPLAY,
+  PHONE_SECONDARY,
+  PHONE_HREF,
+  PHONE_SECONDARY_HREF,
+  INSTAGRAM_URL,
+} from '@/lib/contact';
 
 export default function ContactCTA({ onOrder }: { onOrder: () => void }) {
   return (
@@ -18,10 +25,10 @@ export default function ContactCTA({ onOrder }: { onOrder: () => void }) {
             <li className="flex gap-3">
               <Phone size={18} className="text-brand-gold shrink-0 mt-0.5" />
               <span>
-                <a href="tel:+996551177107" className="font-semibold text-lg block">
+                <a href={PHONE_HREF} className="font-semibold text-lg block">
                   {PHONE_DISPLAY}
                 </a>
-                <a href="tel:+996505177107" className="text-brand-muted hover:text-brand-gold">
+                <a href={PHONE_SECONDARY_HREF} className="text-brand-muted hover:text-brand-gold">
                   {PHONE_SECONDARY}
                 </a>
               </span>

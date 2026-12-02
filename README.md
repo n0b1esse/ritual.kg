@@ -31,5 +31,5 @@ docker compose up -d --build
 - `components/` — Navbar, Hero, Catalog, Services, Gallery (lightbox), Advantages, Testimonials, ContactCTA, Footer, LeadModal, Button, Heading, ProductCard
 - `data/` — `products.ts`, `gallery.ts`
 - `public/img/` — реальные фото работ и логотип из Instagram @ritual.kgz (ig-01…ig-17, avatar)
-- `lib/contact.ts` — WhatsApp (+996 551 177 107) + Telegram интеграция + ссылка на Instagram
+- `lib/contact.ts` — телефоны +996 551 177 107 и +996 506 177 107, WhatsApp + Telegram интеграция + ссылка на Instagram
 - `Dockerfile`, `docker-compose.yml`, `Caddyfile` — production deploy

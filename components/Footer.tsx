@@ -1,6 +1,13 @@
 import Link from 'next/link';
 import { MapPin, Clock, Phone, MessageCircle, Instagram } from 'lucide-react';
-import { WHATSAPP_NUMBER, PHONE_DISPLAY, PHONE_SECONDARY, INSTAGRAM_URL } from '@/lib/contact';
+import {
+  WHATSAPP_NUMBER,
+  PHONE_DISPLAY,
+  PHONE_SECONDARY,
+  PHONE_HREF,
+  PHONE_SECONDARY_HREF,
+  INSTAGRAM_URL,
+} from '@/lib/contact';
 import { NAV_LINKS } from '@/data/navigation';
 import CatalogMenuButton from './CatalogMenuButton';
 
@@ -42,7 +49,7 @@ export default function Footer() {
               <Instagram size={16} />
             </a>
             <a
-              href="tel:+996551177107"
+              href={PHONE_HREF}
               aria-label="Телефон"
               className="flex h-9 w-9 items-center justify-center border border-white/20 hover:border-brand-gold hover:text-brand-gold rounded-[2px] transition-colors"
             >
@@ -74,10 +81,10 @@ export default function Footer() {
             <li className="flex gap-2">
               <Phone size={16} className="mt-0.5 shrink-0 text-brand-gold" />
               <span>
-                <a href="tel:+996551177107" className="hover:text-brand-gold block">
+                <a href={PHONE_HREF} className="hover:text-brand-gold block">
                   {PHONE_DISPLAY}
                 </a>
-                <a href="tel:+996505177107" className="hover:text-brand-gold">
+                <a href={PHONE_SECONDARY_HREF} className="hover:text-brand-gold">
                   {PHONE_SECONDARY}
                 </a>
               </span>
